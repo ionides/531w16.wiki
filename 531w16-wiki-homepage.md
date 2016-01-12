@@ -4,5 +4,5 @@ This wiki will be editable by all. It is intended as a place for adding comments
 
 ### Contents
 
-[Notes #1](Notes\ #1)
+[Comments On Notes #1](Comments\ On\ Notes\ #1)
 
