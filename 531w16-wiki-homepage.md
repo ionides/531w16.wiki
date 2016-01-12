@@ -4,5 +4,5 @@ This wiki will be editable by all. It is intended as a place for adding comments
 
 ### Contents
 
-[Comments on Notes #1](Comments\ on\ Notes\ \#1)
+[Comments on Class Notes #1](https://github.com/ionides/531w16/wiki/Comments-on-Class-Notes-#1)
 
